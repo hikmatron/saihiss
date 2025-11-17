@@ -4,7 +4,8 @@
 <head>
     <meta charset="utf-8">
     <title>SAIHISS Group - Contact | International</title>
-    <meta name="description" content="SAIHISS Group provides expert construction cost consultancy, quantity surveying, BOQ preparation, and project controls for residential, commercial, and infrastructure projects in Sri Lanka and internationally.">
+    <meta name="description"
+        content="SAIHISS Group provides expert construction cost consultancy, quantity surveying, BOQ preparation, and project controls for residential, commercial, and infrastructure projects in Sri Lanka and internationally.">
     <!-- Stylesheets -->
     <link href="assets/css/bootstrap.css" rel="stylesheet">
     <link href="assets/css/style.css" rel="stylesheet">
@@ -44,7 +45,7 @@
                     <div class="inner-container d-flex align-items-center justify-content-between">
                         <!-- Logo -->
                         <div class="logo-box">
-                            <div class="logo"><a href="index.html"><img src="assets/images/logo-light.png"
+                            <div class="logo"><a href="index.html"><img src="assets/images/logo.png"
                                         alt="SAIHISS Logo"></a></div>
                         </div>
 
@@ -61,16 +62,25 @@
                                             <li class="dropdown"><a href="../about.html">About</a></li>
                                             <li class="dropdown"><a href="../services.html">Services</a>
                                                 <ul>
-                                                    <li><a href="services/bill-of-quantities.html">Bills of Quantities</a></li>
-                                                    <li><a href="services/carbon-cost-management.html">Carbon Cost Management</a></li>
-                                                    <li><a href="services/consultancy-advisory.html">Consultancy & Advisory</a></li>
-                                                    <li><a href="services/cost-commercial-management.html">Cost & Commercial Management</a></li>
-                                                    <li><a href="services/construction-project-management.html">Construction Project Management</a></li>
-                                                    <li><a href="services/contract-advisory-services.html">Contract Advisory Services</a></li>
+                                                    <li><a href="services/bill-of-quantities.html">Bills of
+                                                            Quantities</a></li>
+                                                    <li><a href="services/carbon-cost-management.html">Carbon Cost
+                                                            Management</a></li>
+                                                    <li><a href="services/consultancy-advisory.html">Consultancy &
+                                                            Advisory</a></li>
+                                                    <li><a href="services/cost-commercial-management.html">Cost &
+                                                            Commercial Management</a></li>
+                                                    <li><a href="services/construction-project-management.html">Construction
+                                                            Project Management</a></li>
+                                                    <li><a href="services/claims-preparation-defence.html">Claim
+                                                            Preparation and Defence</a></li>
                                                     <li><a href="services/mep.html">MEP</a></li>
-                                                    <li><a href="services/programme-management.html">Programme Management</a></li>
-                                                    <li><a href="services/project-controls.html">Project Controls</a></li>
-                                                    <li><a href="services/project-management-consultancy.html">Project Management Consultancy</a></li>
+                                                    <li><a href="services/programme-management.html">Programme
+                                                            Management</a></li>
+                                                    <li><a href="services/project-controls.html">Project Controls</a>
+                                                    </li>
+                                                    <li><a href="services/project-management-consultancy.html">Project
+                                                            Management Consultancy</a></li>
                                                 </ul>
                                             </li>
                                             <li class="dropdown"><a href="projects.html">Projects</a></li>
@@ -91,8 +101,8 @@
                                 <div class="outer-container">
                                     <div class="inner-container d-flex align-items-center justify-content-between">
                                         <div class="logo-box">
-                                            <div class="logo"><a href="index.html"><img
-                                                        src="assets/images/logo-light.png" alt="SAIHISS Logo"></a></div>
+                                            <div class="logo"><a href="index.html"><img src="assets/images/logo.png"
+                                                        alt="SAIHISS Logo"></a></div>
                                         </div>
                                         <div class="right-column d-flex align-items-center">
                                             <div class="nav-outer">
@@ -117,18 +127,20 @@
                             <div class="menu-backdrop"></div>
                             <div class="close-btn"><span class="fal fa-times"></span></div>
                             <nav class="menu-box">
-                                <div class="nav-logo">
-                                    <a href="index.html"><img src="assets/images/logo-light.png" alt="SAIHISS Logo"></a>
+                                <div class="nav-logo logo-box">
+                                    <a href="index.html"><img src="assets/images/logo.png" alt="SAIHISS Logo"></a>
                                 </div>
                                 <div class="menu-outer">
                                     <!-- Cloned from desktop menu by JavaScript -->
                                 </div>
                                 <div class="social-links">
                                     <ul class="clearfix">
-                                        <li><a href="#"><span class="fab fa-facebook-square"></span></a></li>
-                                        <li><a href="#"><span class="fab fa-linkedin-in"></span></a></li>
-                                        <li><a href="#"><span class="fab fa-instagram"></span></a></li>
-                                        <li><a href="#"><span class="fab fa-youtube"></span></a></li>
+                                        <li><a href="https://www.facebook.com/saihiss/"><span
+                                                    class="fab fa-facebook-square"></span></a></li>
+                                        <li><a href="https://www.linkedin.com/company/saihiss/"><span
+                                                    class="fab fa-linkedin-in"></span></a></li>
+                                        <li><a href="https://x.com/SAIHISSx"><span class="fab fa-twitter"></span></a>
+                                        </li>
                                     </ul>
                                 </div>
                             </nav>
@@ -212,12 +224,34 @@
                     <!-- Newsletter Widget -->
                     <div class="newsletter-widget">
                         <h4 class="fs_22 fw_medium mb_20">Newsletter Subscription</h4>
-                        <form action="#">
-                            <input type="email" placeholder="Enter Email Address">
-                            <button class="btn-1 pt_18 pb_15 pl_30 pr_30 ff_sec fw_bold tt_u fs_14 ls_1">
+                        <form id="newsletterForm" action="https://formspree.io/f/mnnzraop" method="POST">
+                            <input type="email" name="email" placeholder="Enter Email Address" required>
+                            <button class="btn-1 pt_18 pb_15 pl_30 pr_30 ff_sec fw_bold tt_u fs_14 ls_1" type="submit">
                                 Subscribe <i class="flaticon-right-arrow-1"></i><span></span>
                             </button>
                         </form>
+                        <script>
+                            const newsletterForm = document.getElementById('newsletterForm');
+                            newsletterForm.addEventListener('submit', async function (e) {
+                                e.preventDefault();
+                                const formData = new FormData(newsletterForm);
+                                try {
+                                    const resp = await fetch(newsletterForm.action, {
+                                        method: 'POST',
+                                        body: formData,
+                                        headers: { 'Accept': 'application/json' }
+                                    });
+                                    if (resp.ok) {
+                                        alert('Thank you for subscribing!');
+                                        newsletterForm.reset();
+                                    } else {
+                                        alert('Sorry, something went wrong. Please try again.');
+                                    }
+                                } catch (err) {
+                                    alert('Network error. Please try again.');
+                                }
+                            });
+                        </script>
                     </div>
                 </div>
             </div>
@@ -250,7 +284,7 @@
                                     construction decisions.</p>
                                 <span>Fields marked with an * are required</span>
                             </div>
-                            <form method="post" action="contact.html">
+                            <form id="contactForm" action="https://formspree.io/f/myzpvgno" method="POST">
                                 <div class="form-group">
                                     <input type="text" name="name" placeholder="Name *" required>
                                 </div>
@@ -263,7 +297,37 @@
                                 <div class="form-group message-btn">
                                     <button type="submit">Submit Message</button>
                                 </div>
+                                <!-- optional honeypot -->
+                                <input type="text" name="_gotcha" style="display:none">
                             </form>
+
+                            <script>
+                                const form = document.getElementById('contactForm');
+                                form.addEventListener('submit', async (e) => {
+                                    e.preventDefault();
+
+                                    const formData = new FormData(form);
+
+                                    try {
+                                        const resp = await fetch(form.action, {
+                                            method: 'POST',
+                                            body: formData,
+                                            headers: { 'Accept': 'application/json' } // ensures JSON response
+                                        });
+
+                                        if (resp.ok) {
+                                            alert('Thank you for contacting us! You will be redirected to the home page.');
+                                            window.location.href = '/index.html';
+                                        } else {
+                                            // show inline error
+                                            alert('Sorry, something went wrong. Please try again.');
+                                        }
+                                    } catch (err) {
+                                        alert('Network error. Please try again.');
+                                    }
+                                });
+                            </script>
+
                         </div>
                     </div>
                     <div class="col-lg-5 col-md-12 col-sm-12 info-column">
@@ -274,7 +338,8 @@
                                 <h6>Sri Lanka - Group Office</h6>
                                 <p>No: 608 Level 3/2,<br>Ascon Res & Commercial Complex,<br>Colombo 0900, Sri Lanka.</p>
                                 <h6>Sri Lanka - Regional Office</h6>
-                                <p>Level 2 & 3, (Seylan Bank Complex)<br>Ampara 1st Street, <br>Sammanthurai, Sri Lanka.</p>
+                                <p>Level 2 & 3, (Seylan Bank Complex)<br>Ampara 1st Street, <br>Sammanthurai, Sri Lanka.
+                                </p>
                                 <h6>Australia / New Zealand</h6>
                                 <p>PO Box 2322,<br>12/23 Bay Rd, Taren Point NSW 2229</p>
                             </div>
@@ -339,8 +404,8 @@
                     <!-- Company Info -->
                     <div class="col-lg-3 col-md-6">
                         <div class="about-widget mb_40">
-                            <div class="logo mb_30">
-                                <img src="assets/images/logo-light.png" alt="SAIHISS Group Logo">
+                            <div class="logo mb_30" style="background: #D3DBE2;">
+                                <img src="assets/images/logo.png" alt="SAIHISS Group Logo">
                             </div>
                             <p class="c_light2 fs_17 fw_medium">
                                 SAIHISS Group is a leading consultancy firm offering Project Management and
@@ -368,16 +433,20 @@
                         <div class="link-widget-1 mb_40">
                             <h4 class="fs_22 fw_medium mb_20 c_light fs_17">Our Services</h4>
                             <ul class="link-widget-1-list c_light2 fw_medium">
-                                                    <li><a href="services/bill-of-quantities.html">Bills of Quantities</a></li>
-                                                    <li><a href="services/carbon-cost-management.html">Carbon Cost Management</a></li>
-                                                    <li><a href="services/consultancy-advisory.html">Consultancy & Advisory</a></li>
-                                                    <li><a href="services/cost-commercial-management.html">Cost & Commercial Management</a></li>
-                                                    <li><a href="services/construction-project-management.html">Construction Project Management</a></li>
-                                                    <li><a href="services/contract-advisory-services.html">Contract Advisory Services</a></li>
-                                                    <li><a href="services/mep.html">MEP</a></li>
-                                                    <li><a href="services/programme-management.html">Programme Management</a></li>
-                                                    <li><a href="services/project-controls.html">Project Controls</a></li>
-                                                    <li><a href="services/project-management-consultancy.html">Project Management Consultancy</a></li>
+                                <li><a href="services/bill-of-quantities.html">Bills of Quantities</a></li>
+                                <li><a href="services/carbon-cost-management.html">Carbon Cost Management</a></li>
+                                <li><a href="services/consultancy-advisory.html">Consultancy & Advisory</a></li>
+                                <li><a href="services/cost-commercial-management.html">Cost & Commercial Management</a>
+                                </li>
+                                <li><a href="services/construction-project-management.html">Construction Project
+                                        Management</a></li>
+                                <li><a href="services/claims-preparation-defence.html">Claim Preparation and Defence</a>
+                                </li>
+                                <li><a href="services/mep.html">MEP</a></li>
+                                <li><a href="services/programme-management.html">Programme Management</a></li>
+                                <li><a href="services/project-controls.html">Project Controls</a></li>
+                                <li><a href="services/project-management-consultancy.html">Project Management
+                                        Consultancy</a></li>
                             </ul>
                         </div>
                     </div>
@@ -391,17 +460,20 @@
                                 LEVEL 3/2, No: 608, <br> Dr. Danister De Silva Mawatha,<br>Baseline Road, Colombo 009
                             </p>
                             <p class="c_light2 fw_medium mb_10"><strong>Phone:</strong> (+94) 77 333 2008</p>
+                            <p class="c_light2 fw_medium mb_10"><strong>Office:</strong> (+94) 67 205 6777</p>
                             <p class="c_light2 fw_medium mb_10"><strong>Email:</strong> <a
                                     href="mailto:hello@saihissgroup.com" class="c_light2">hello@saihissgroup.com</a>
                             </p>
                             <p class="c_light2 fw_medium"><strong>Hours:</strong> Mon - Sat: 9:00 - 17:00</p>
 
                             <ul class="footer-social-media mt_20">
-                                <li><a class="hvr-zoom-1 hvr-zoom-1-primary" href="#"><i
+                                <li><a class="hvr-zoom-1 hvr-zoom-1-primary" href="https://www.facebook.com/saihiss/"><i
                                             class="fab fa-facebook-f"></i></a></li>
-                                <li><a class="hvr-zoom-1 hvr-zoom-1-primary" href="#"><i
+                                <li><a class="hvr-zoom-1 hvr-zoom-1-primary"
+                                        href="https://www.linkedin.com/company/saihiss/"><i
                                             class="fab fa-linkedin-in"></i></a></li>
-                                <li><a class="hvr-zoom-1 hvr-zoom-1-primary" href="#"><i class="fab fa-twitter"></i></a>
+                                <li><a class="hvr-zoom-1 hvr-zoom-1-primary" href="https://x.com/SAIHISSx"><i
+                                            class="fab fa-twitter"></i></a>
                                 </li>
                             </ul>
                         </div>

@@ -17,7 +17,7 @@
                     <div class="inner-container d-flex align-items-center justify-content-between">
                         <!-- Logo -->
                         <div class="logo-box">
-                            <div class="logo"><a href="index.html"><img src="../assets/images/logo-light.png"
+                            <div class="logo"><a href="index.html"><img src="../assets/images/logo.png"
                                         alt="SAIHISS Logo"></a></div>
                         </div>
 
@@ -44,7 +44,7 @@
                                                             Management</a></li>
                                                     <li><a href="construction-project-management.html">Construction
                                                             Project Management</a></li>
-                                                    <li><a href="services/contract-advisory-services.html">Contract Advisory
+                                                    <li><a href="services/claims-preparation-defence.html">Contract Advisory
                                                             Services</a></li>
                                                     <li><a href="mep.html">MEP</a></li>
                                                     <li><a href="programme-management.html">Programme Management</a>
@@ -74,7 +74,7 @@
                                     <div class="inner-container d-flex align-items-center justify-content-between">
                                         <div class="logo-box">
                                             <div class="logo"><a href="index.html"><img
-                                                        src="../assets/images/logo-light.png" alt="SAIHISS Logo"></a>
+                                                        src="../assets/images/logo.png" alt="SAIHISS Logo"></a>
                                             </div>
                                         </div>
                                         <div class="right-column d-flex align-items-center">
@@ -100,8 +100,8 @@
                             <div class="menu-backdrop"></div>
                             <div class="close-btn"><span class="fal fa-times"></span></div>
                             <nav class="menu-box">
-                                <div class="nav-logo">
-                                    <a href="index.html"><img src="../assets/images/logo-light.png"
+                                <div class="nav-logo" style="background: rgb(211, 219, 226);>
+                                    <a href="index.html"><img src="../assets/images/logo.png"
                                             alt="SAIHISS Logo"></a>
                                 </div>
                                 <div class="menu-outer">
@@ -109,10 +109,7 @@
                                 </div>
                                 <div class="social-links">
                                     <ul class="clearfix">
-                                        <li><a href="#"><span class="fab fa-facebook-square"></span></a></li>
-                                        <li><a href="#"><span class="fab fa-linkedin-in"></span></a></li>
-                                        <li><a href="#"><span class="fab fa-instagram"></span></a></li>
-                                        <li><a href="#"><span class="fab fa-youtube"></span></a></li>
+                                        <li><a href="https://www.facebook.com/saihiss/"><span class="fab fa-facebook-square"></span></a></li>                                         <li><a href="https://www.linkedin.com/company/saihiss/"><span class="fab fa-linkedin-in"></span></a></li>                                         <li><a href="https://x.com/SAIHISSx"><span class="fab fa-twitter"></span></a></li>
                                     </ul>
                                 </div>
                             </nav>
@@ -196,12 +193,34 @@
                     <!-- Newsletter Widget -->
                     <div class="newsletter-widget">
                         <h4 class="fs_22 fw_medium mb_20">Newsletter Subscription</h4>
-                        <form action="#">
-                            <input type="email" placeholder="Enter Email Address">
-                            <button class="btn-1 pt_18 pb_15 pl_30 pr_30 ff_sec fw_bold tt_u fs_14 ls_1">
+                        <form id="newsletterForm" action="https://formspree.io/f/mnnzraop" method="POST">
+                            <input type="email" name="email" placeholder="Enter Email Address" required>
+                            <button class="btn-1 pt_18 pb_15 pl_30 pr_30 ff_sec fw_bold tt_u fs_14 ls_1" type="submit">
                                 Subscribe <i class="flaticon-right-arrow-1"></i><span></span>
                             </button>
                         </form>
+                        <script>
+                            const newsletterForm = document.getElementById('newsletterForm');
+                            newsletterForm.addEventListener('submit', async function (e) {
+                                e.preventDefault();
+                                const formData = new FormData(newsletterForm);
+                                try {
+                                    const resp = await fetch(newsletterForm.action, {
+                                        method: 'POST',
+                                        body: formData,
+                                        headers: { 'Accept': 'application/json' }
+                                    });
+                                    if (resp.ok) {
+                                        alert('Thank you for subscribing!');
+                                        newsletterForm.reset();
+                                    } else {
+                                        alert('Sorry, something went wrong. Please try again.');
+                                    }
+                                } catch (err) {
+                                    alert('Network error. Please try again.');
+                                }
+                            });
+                        </script>
                     </div>
                 </div>
             </div>
@@ -273,7 +292,7 @@
                 <div class="row">
                     <div class="col-lg-3 col-md-6">
                         <div class="about-widget mb_40">
-                            <div class="logo mb_30"><img src="assets/images/logo-light.png" alt=""></div>
+                            <div class="logo mb_30" style="background: #D3DBE2;"><img src="assets/images/logo.png" alt=""></div>
                             <p class="c_light2 fs_17 fw_medium">Capitalize on low hanging fruit to identify a ballpark value added activity to beta test. 
                             </p>
                         </div>
@@ -315,7 +334,7 @@
                             <ul class="footer-social-media">
                                 <li><a class="hvr-zoom-1 hvr-zoom-1-primary" href="#"><i class="fab fa-facebook-f"></i></a></li>
                                 <li><a class="hvr-zoom-1 hvr-zoom-1-primary" href="#"><i class="fab fa-linkedin-in"></i></a></li>
-                                <li><a class="hvr-zoom-1 hvr-zoom-1-primary" href="#"><i class="fab fa-twitter"></i></a></li>
+                                <li><a class="hvr-zoom-1 hvr-zoom-1-primary" href="https://x.com/SAIHISSx"><i class="fab fa-twitter"></i></a></li>
                                 <li><a class="hvr-zoom-1 hvr-zoom-1-primary" href="#"><i class="fab fa-google-plus-g"></i></a></li>
                             </ul>
                         </div>

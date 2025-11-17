@@ -4,7 +4,8 @@
 <head>
     <meta charset="utf-8">
     <title>SAIHISS Group - Construction Cost Consultancy | International</title>
-    <meta name="description" content="SAIHISS Group provides expert construction cost consultancy, quantity surveying, BOQ preparation, and project controls for residential, commercial, and infrastructure projects in Sri Lanka and internationally.">
+    <meta name="description"
+        content="SAIHISS Group provides expert construction cost consultancy, quantity surveying, BOQ preparation, and project controls for residential, commercial, and infrastructure projects in Sri Lanka and internationally.">
     <!-- Stylesheets -->
     <link href="assets/css/bootstrap.css" rel="stylesheet">
     <link href="assets/css/style.css" rel="stylesheet">
@@ -46,9 +47,16 @@
                 <div class="outer-container">
                     <div class="inner-container d-flex align-items-center justify-content-between">
                         <!-- Logo -->
-                        <div class="logo-box">
-                            <div class="logo"><a href="index.html"><img src="assets/images/logo-light.png"
-                                        alt="SAIHISS Logo"></a></div>
+                        <div class="logo-box"
+                            style="display:flex; flex-direction:column; align-items:center; justify-content:center; background: rgb(211, 219, 226);">
+                            <div class="logo" style="text-align:center;">
+                                <a href="index.html">
+                                    <img src="assets/images/logo.png" alt="SAIHISS Logo"><br>
+                                    <span
+                                        style="display:inline-block; margin: 8px 8px 0px 8px">Engineers&nbsp;|&nbsp;Project
+                                        Managers&nbsp;|&nbsp;Cost Consultants</span>
+                                </a>
+                            </div>
                         </div>
 
                         <!-- Navigation -->
@@ -64,21 +72,29 @@
                                             <li class="dropdown"><a href="about.html">About</a></li>
                                             <li class="dropdown"><a href="services.html">Services</a>
                                                 <ul>
-                                                    <li><a href="services/bill-of-quantities.html">Bills of Quantities</a></li>
-                                                    <li><a href="services/carbon-cost-management.html">Carbon Cost Management</a>
+                                                    <li><a href="services/bill-of-quantities.html">Bills of
+                                                            Quantities</a></li>
+                                                    <li><a href="services/carbon-cost-management.html">Carbon Cost
+                                                            Management</a>
                                                     </li>
-                                                    <li><a href="services/consultancy-advisory.html">Consultancy &amp; Advisory</a></li>
-                                                    <li><a href="services/cost-commercial-management.html">Cost &amp; Commercial
+                                                    <li><a href="services/consultancy-advisory.html">Consultancy &amp;
+                                                            Advisory</a></li>
+                                                    <li><a href="services/cost-commercial-management.html">Cost &amp;
+                                                            Commercial
                                                             Management</a></li>
                                                     <li><a href="services/construction-project-management.html">Construction
                                                             Project Management</a></li>
-                                                    <li><a href="services/contract-advisory-services.html">Contract Advisory
+                                                    <li><a href="services/claims-preparation-defence.html">Contract
+                                                            Advisory
                                                             Services</a></li>
                                                     <li><a href="services/mep.html">MEP</a></li>
-                                                    <li><a href="services/programme-management.html">Programme Management</a>
+                                                    <li><a href="services/programme-management.html">Programme
+                                                            Management</a>
                                                     </li>
-                                                    <li><a href="services/project-controls.html">Project Controls</a></li>
-                                                    <li><a href="services/project-management-consultancy.html">Project Management
+                                                    <li><a href="services/project-controls.html">Project Controls</a>
+                                                    </li>
+                                                    <li><a href="services/project-management-consultancy.html">Project
+                                                            Management
                                                             Consultancy</a></li>
                                                 </ul>
                                             </li>
@@ -101,8 +117,8 @@
                                 <div class="outer-container">
                                     <div class="inner-container d-flex align-items-center justify-content-between">
                                         <div class="logo-box">
-                                            <div class="logo"><a href="index.html"><img
-                                                        src="assets/images/logo-light.png" alt="SAIHISS Logo"></a></div>
+                                            <div class="logo"><a href="index.html"><img src="assets/images/logo.png"
+                                                        alt="SAIHISS Logo"></a></div>
                                         </div>
                                         <div class="right-column d-flex align-items-center">
                                             <div class="nav-outer">
@@ -127,18 +143,20 @@
                             <div class="menu-backdrop"></div>
                             <div class="close-btn"><span class="fal fa-times"></span></div>
                             <nav class="menu-box">
-                                <div class="nav-logo">
-                                    <a href="index.html"><img src="assets/images/logo-light.png" alt="SAIHISS Logo"></a>
+                                <div class="nav-logo" style="background: rgb(211, 219, 226); style="background: rgb(211, 219, 226);">
+                                    <a href="index.html"><img src="assets/images/logo.png" alt="SAIHISS Logo"></a>
                                 </div>
                                 <div class="menu-outer">
                                     <!-- Cloned from desktop menu by JavaScript -->
                                 </div>
                                 <div class="social-links">
                                     <ul class="clearfix">
-                                        <li><a href="#"><span class="fab fa-facebook-square"></span></a></li>
-                                        <li><a href="#"><span class="fab fa-linkedin-in"></span></a></li>
-                                        <li><a href="#"><span class="fab fa-instagram"></span></a></li>
-                                        <li><a href="#"><span class="fab fa-youtube"></span></a></li>
+                                        <li><a href="https://www.facebook.com/saihiss/"><span
+                                                    class="fab fa-facebook-square"></span></a></li>
+                                        <li><a href="https://www.linkedin.com/company/saihiss/"><span
+                                                    class="fab fa-linkedin-in"></span></a></li>
+                                        <li><a href="https://x.com/SAIHISSx"><span class="fab fa-twitter"></span></a>
+                                        </li>
                                     </ul>
                                 </div>
                             </nav>
@@ -223,12 +241,34 @@
                     <!-- Newsletter Widget -->
                     <div class="newsletter-widget">
                         <h4 class="fs_22 fw_medium mb_20">Newsletter Subscription</h4>
-                        <form action="#">
-                            <input type="email" placeholder="Enter Email Address">
-                            <button class="btn-1 pt_18 pb_15 pl_30 pr_30 ff_sec fw_bold tt_u fs_14 ls_1">
+                        <form id="newsletterForm" action="https://formspree.io/f/mnnzraop" method="POST">
+                            <input type="email" name="email" placeholder="Enter Email Address" required>
+                            <button class="btn-1 pt_18 pb_15 pl_30 pr_30 ff_sec fw_bold tt_u fs_14 ls_1" type="submit">
                                 Subscribe <i class="flaticon-right-arrow-1"></i><span></span>
                             </button>
                         </form>
+                        <script>
+                            const newsletterForm = document.getElementById('newsletterForm');
+                            newsletterForm.addEventListener('submit', async function (e) {
+                                e.preventDefault();
+                                const formData = new FormData(newsletterForm);
+                                try {
+                                    const resp = await fetch(newsletterForm.action, {
+                                        method: 'POST',
+                                        body: formData,
+                                        headers: { 'Accept': 'application/json' }
+                                    });
+                                    if (resp.ok) {
+                                        alert('Thank you for subscribing!');
+                                        newsletterForm.reset();
+                                    } else {
+                                        alert('Sorry, something went wrong. Please try again.');
+                                    }
+                                } catch (err) {
+                                    alert('Network error. Please try again.');
+                                }
+                            });
+                        </script>
                     </div>
                 </div>
             </div>
@@ -240,17 +280,21 @@
         <!-- banner-style-18 -->
         <section class="banner-style-18 overflow-hidden">
             <div class="outer-container">
-                <div class="bg-layer" style="background-image: url(assets/images/buildings/right-side-building.webp);"></div>
+                <div class="bg-layer" style="background-image: url(assets/images/buildings/right-side-building.webp);">
+                </div>
                 <div class="auto-container">
                     <div class="content-box">
                         <span>Precision. Transparency. Value.</span>
                         <h2>Construction Cost Consultants</h2>
                         <h3>Quantity Surveying & Project Controls</h3>
                         <p>We provide cost planning, tender documentation, and contract support to ensure financial
-                            control across your construction projects in Australia, New Zea Lanad, Canada and Middle East and North Africa</p>
+                            control across your construction projects in Australia, New Zealand, Canada and Middle
+                            East and North Africa</p>
                         <div class="btn-box">
-                        <a href="#" class="theme-btn-one" id="book-consultation" onclick="Calendly.initPopupWidget({url: 'https://calendly.com/contact-saihiss/30min'});return false;">Request Consultation</a>
-                    </div>
+                            <a href="#" class="theme-btn-one" id="book-consultation"
+                                onclick="Calendly.initPopupWidget({url: 'https://calendly.com/contact-saihiss/30min'});return false;">Request
+                                Consultation</a>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -265,14 +309,16 @@
 
         <!-- about-style-seven -->
         <section class="about-style-seven">
-            <figure class="image-layer"><img src="assets/images/resource/construction-man.png" alt="SAIHISS Consultant">
+            <figure class="image-layer"><img src="assets/images/resource/construction-consultant.png"
+                    alt="SAIHISS Consultant">
             </figure>
             <div class="auto-container">
                 <div class="row clearfix">
                     <div class="col-lg-9 col-md-12 col-sm-12 content-column">
                         <div class="content-box">
                             <span class="sub-title">Who We Are</span>
-                            <h2>We are a leading construction cost consultancy firm delivering expert solutions across the globe</h2>
+                            <h2>We are a leading construction cost consultancy firm delivering expert solutions across
+                                the globe</h2>
                             <p>
                                 At SAIHISS Group, we specialize in quantity surveying, BOQ preparation, tender
                                 documentation, and cost control. With a multidisciplinary team of certified
@@ -347,7 +393,7 @@
                             </ul>
                         </div>
                         <div class="col-lg-3 col-md-6 col-sm-12 list-column">
-                            <ul class="list-item clearfix">
+                            <ul class="list-item clearfix text-nowrap">
                                 <li>-&nbsp;&nbsp;BOQ Preparation</li>
                                 <li>-&nbsp;&nbsp;Contract Administration</li>
                                 <li>-&nbsp;&nbsp;Progress Valuation</li>
@@ -395,37 +441,6 @@
         </section>
         <!-- service-style-five end -->
 
-        <!-- vision-section -->
-        <section class="vision-section">
-            <div class="large-container">
-                <div class="row clearfix">
-                    <div class="col-lg-6 col-md-12 col-sm-12 content-column">
-                        <div class="content-box">
-                            <div class="sec-title light mb_40">
-                                <span class="sub-title">our vision for long term</span>
-                                <h2>Influential and impactful</h2>
-                            </div>
-                            <div class="text-box">
-                                <p>We often find ourselves working side-by-side with home healthcare providers in order
-                                    to deliver the best possible caregiving services to fit each client's needs. For
-                                    example, the our agency may change your loved one's prescription or recommend a
-                                    therapy regimen. Our caregivers are there with your family member.</p>
-                                <p>If you or your loved one is in need of caregiving services, we encourage you to reach
-                                    out for a complimentary evaluation so we can customize an appropriate plan of care.
-                                    <a href="contact.html">Contact us</a> for more information.
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-lg-6 col-md-12 col-md-12 image-column">
-                        <figure class="image-box"><img src="assets/images/buildings/verticle-building.webp" alt=""></figure>
-                    </div>
-                </div>
-            </div>
-        </section>
-        <!-- vision-section end -->
-
-
         <!-- feature-style-three -->
         <section class="feature-style-three">
             <div class="large-container">
@@ -437,8 +452,9 @@
                                 <h2>Precision in Planning, Excellence in Execution</h2>
                             </div>
                             <div class="text">
-                                At SAIHISS Group, we bring years of experience in cost consultancy and project budgeting
-                                across public, private, and international infrastructure sectors in Sri Lanka.
+                                At SAIHISS Group, we leverage years of expertise in cost consultancy, as well as project
+                                and program management, serving public, private, and international infrastructure
+                                sectors worldwide.
                             </div>
                             <h3>Trusted Cost Consultants in the Industry</h3>
                             <p>
@@ -466,64 +482,181 @@
         </section>
         <!-- feature-style-three end -->
 
-        <!-- testimonial-style-two -->
-        <section class="testimonial-style-two home-18">
-            <div class="auto-container">
-                <div class="row">
-                    <div class="col-lg-4">
-                        <div class="sec-title">
-                            <span class="sub-title">Testimonials</span>
-                            <h2>What Our Clients Say</h2>
-                            <div class="slider-nav-style-2 testimonial-1-nav ps-lg-5">
-                                <div class="slider-control slider-button-prev2"><img
-                                        src="assets/images/icons/icon-left.png" alt=""></div>
-                                <div class="slider-control slider-button-next2"><img
-                                        src="assets/images/icons/icon-right.png" alt=""></div>
-                            </div>
+        <!-- why-choose-us-section -->
+        <section class="why-choose-us-section pt_100 pb_100" style="background-color: #101B2B;">
+            <div class="large-container">
+                <div class="sec-title mb_40 text-center">
+                    <span class="sub-title theme-color ff_sec fw_bold tt_u fs_14 ls_1 mb_15">WHY CHOOSE US</span>
+                    <h2 class="fw_black fs_45 mb_20" style="color: #fff;">We are Creative & Professional</h2>
+                </div>
+                <div class="row clearfix">
+                    <!-- Creative -->
+                    <div class="col-lg-6 col-md-6 col-sm-12 mb_40 d-flex">
+                        <div class="choose-us-box b_radius_6 p_35 bg_light flex-fill"
+                            style="min-height: 100%; color: #101B2B;">
+                            <h3 class="fs_28 fw_medium mb_15 theme-color">We Are Creative</h3>
+                            <p>
+                                We imagine what can be and then we create solutions to develop and deliver design
+                                excellence and great project outcomes. Driven by passion & ideas and fueled by expertise
+                                and great know-how, we are providing 360 degree of creative services.
+                            </p>
                         </div>
                     </div>
-                    <div class="col-lg-8">
-                        <div class="swiper-container two-item-carousel">
-                            <div class="swiper-wrapper">
-                                <!-- Slide Item -->
-                                <div class="swiper-slide">
-                                    <div class="testimonials-1-block">
-                                        <div class="testimonials-1-top-content">
-                                            <div class="testimonials-1-quote"><i class="flaticon-quotation"></i></div>
-                                            <div class="testimonials-1-desc">SAIHISS provided us with crystal clear
-                                                estimates, proactive communication, and excellent value engineering
-                                                throughout our project. Highly recommended!</div>
-                                        </div>
-                                        <div class="testimonials-1-author">
-                                            <div class="testimonials-1-author-image"><img
-                                                    src="assets/images/testimonials/hassan-al-amoudi.png" alt=""></div>
-                                            <div class="testimonials-1-author-title">Hassan Al-Amoudi</div>
-                                            <div class="testimonials-1-designation">Electrical Engineering Consultant, KSA</div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <!-- Slide Item -->
-                                <div class="swiper-slide">
-                                    <div class="testimonials-1-block">
-                                        <div class="testimonials-1-top-content">
-                                            <div class="testimonials-1-quote"><i class="flaticon-quotation"></i></div>
-                                            <div class="testimonials-1-desc">I've been happy with the services provided by SAIHISS GROUP. Eng. Irshad &amp; Eng. Munaff have been wonderful! They have returned my calls quickly, and answered all my questions.</div>
-                                        </div>
-                                        <div class="testimonials-1-author">
-                                            <div class="testimonials-1-author-image"><img
-                                                    src="assets/images/testimonials/testimonial-user.png" alt=""></div>
-                                            <div class="testimonials-1-author-title">Firas Al Joubori</div>
-                                            <div class="testimonials-1-designation">CEO, Science Forum</div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
+                    <!-- Honest & Dependable -->
+                    <div class="col-lg-6 col-md-12 col-sm-12 mb_40">
+                        <div class="choose-us-box b_radius_6 p_35 bg_light">
+                            <h3 class="fs_28 fw_medium mb_15 theme-color">Honest And Dependable</h3>
+                            <p>
+                                No matter how big or small your project is, we will be realistic in what we propose,
+                                what resources we will allocate and how much it would cost you. We will take great care
+                                about managing your expectations and always deliver more than you expect – ideas and
+                                advice how final solution can be improved and how it can affect your business – for
+                                good.
+                            </p>
+                        </div>
+                    </div>
+                    <!-- Quality Commitment -->
+                    <div class="col-lg-6 col-md-12 col-sm-12 mb_40">
+                        <div class="choose-us-box b_radius_6 p_35 bg_light">
+                            <h3 class="fs_28 fw_medium mb_15 theme-color">Quality Commitment</h3>
+                            <p>
+                                Our engineering team combines practical experience and advanced qualifications to
+                                deliver efficient, high-quality designs. Senior experts oversee every project to ensure
+                                top standards, timely delivery, and budget compliance.
+                            </p>
+                        </div>
+                    </div>
+                    <!-- Always Improving -->
+                    <div class="col-lg-6 col-md-12 col-sm-12 mb_40">
+                        <div class="choose-us-box b_radius_6 p_35 bg_light">
+                            <h3 class="fs_28 fw_medium mb_15 theme-color">We Are Always Improving</h3>
+                            <p>
+                                Our highly qualified and technically competent managers, engineers and technicians allow
+                                us to capture a sizable share of the market. We are currently working on a number of
+                                different clients' projects in different portfolios and industries.
+                            </p>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
-        <!-- testimonial-style-two end -->
+        <!-- why-choose-us-section end -->
+
+
+        <!-- sectors -->
+        <section class=" pt_100">
+            <div class="auto-container">
+                <span class="sub-title theme-color ff_sec fw_bold tt_u fs_14 ls_1 mb_15">SECTORS</span>
+                <h2 class="fw_black fs_25 mb_10 mt_10">Where We Operate</h2>
+                <p class="mb_50 fs_18">We deliver cost and project expertise across a diverse range of sectors.</p>
+
+                <div class="row">
+                    <!-- 01 -->
+                    <div class="col-lg-4">
+                        <div class="wow fadeInUp" data-wow-delay=".1s" data-wow-duration="1.5s">
+                            <div
+                                class="icon_box_1 icon_box_1_with_hover alt mb_30 p_relative d-flex p_35 pt_40 b_radius_6">
+                                <div>
+                                    <i class="flaticon-skyscrapers fs_65 c_primary mb_40 d_iblock"></i>
+                                    <h4 class="fs_24 fw_normal c_dark4">Commercial &amp; Retail</h4>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 02 -->
+                    <div class="col-lg-4">
+                        <div class="wow fadeInUp" data-wow-delay=".15s" data-wow-duration="1.5s">
+                            <div
+                                class="icon_box_1 icon_box_1_with_hover alt mb_30 p_relative d-flex p_35 pt_40 b_radius_6">
+                                <div>
+                                    <i class="flaticon-plus fs_65 c_primary mb_40 d_iblock"></i>
+                                    <h4 class="fs_24 fw_normal c_dark4">Health</h4>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 03 -->
+                    <div class="col-lg-4">
+                        <div class="wow fadeInUp" data-wow-delay=".2s" data-wow-duration="1.5s">
+                            <div
+                                class="icon_box_1 icon_box_1_with_hover alt mb_30 p_relative d-flex p_35 pt_40 b_radius_6">
+                                <div>
+                                    <i class="flaticon-interior-design fs_65 c_primary mb_40 d_iblock"></i>
+                                    <h4 class="fs_24 fw_normal c_dark4">Aged Care</h4>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 04 -->
+                    <div class="col-lg-4">
+                        <div class="wow fadeInUp" data-wow-delay=".25s" data-wow-duration="1.5s">
+                            <div
+                                class="icon_box_1 icon_box_1_with_hover alt mb_30 p_relative d-flex p_35 pt_40 b_radius_6">
+                                <div>
+                                    <i class="flaticon-planning fs_65 c_primary mb_40 d_iblock"></i>
+                                    <h4 class="fs_24 fw_normal c_dark4">Research &amp; Laboratories</h4>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 05 -->
+                    <div class="col-lg-4">
+                        <div class="wow fadeInUp" data-wow-delay=".3s" data-wow-duration="1.5s">
+                            <div
+                                class="icon_box_1 icon_box_1_with_hover alt mb_30 p_relative d-flex p_35 pt_40 b_radius_6">
+                                <div>
+                                    <i class="flaticon-building-1 fs_65 c_primary mb_40 d_iblock"></i>
+                                    <h4 class="fs_24 fw_normal c_dark4">Education</h4>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 06 -->
+                    <div class="col-lg-4">
+                        <div class="wow fadeInUp" data-wow-delay=".35s" data-wow-duration="1.5s">
+                            <div
+                                class="icon_box_1 icon_box_1_with_hover alt mb_30 p_relative d-flex p_35 pt_40 b_radius_6">
+                                <div>
+                                    <i class="flaticon-trowel fs_65 c_primary mb_40 d_iblock"></i>
+                                    <h4 class="fs_24 fw_normal c_dark4">Residential</h4>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 07 -->
+                    <div class="col-lg-4">
+                        <div class="wow fadeInUp" data-wow-delay=".4s" data-wow-duration="1.5s">
+                            <div
+                                class="icon_box_1 icon_box_1_with_hover alt mb_30 p_relative d-flex p_35 pt_40 b_radius_6">
+                                <div>
+                                    <i class="flaticon-construction fs_65 c_primary mb_40 d_iblock"></i>
+                                    <h4 class="fs_24 fw_normal c_dark4">Civil &amp; Infrastructure</h4>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 08 -->
+                    <div class="col-lg-4">
+                        <div class="wow fadeInUp" data-wow-delay=".45s" data-wow-duration="1.5s">
+                            <div
+                                class="icon_box_1 icon_box_1_with_hover alt mb_30 p_relative d-flex p_35 pt_40 b_radius_6">
+                                <div>
+                                    <i class="flaticon-worker-1 fs_65 c_primary mb_40 d_iblock"></i>
+                                    <h4 class="fs_24 fw_normal c_dark4">Defense</h4 </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+        </section>
+
 
         <!-- faq-section -->
         <section class="faq-section home-18">
@@ -542,8 +675,8 @@
                                 <div class="acc-content">
                                     <div class="content">
                                         <p>Yes, we provide professional BOQs, cost plans, and pre-contract estimates for
-                                            both private sector and government-funded infrastructure projects across Sri
-                                            Lanka.</p>
+                                            both private sector and government-funded infrastructure projects across
+                                            Australia, New Zealand, Canada and Middle East and North Africa</p>
                                     </div>
                                 </div>
                             </li>
@@ -561,7 +694,7 @@
                                 <div class="acc-content">
                                     <div class="content">
                                         <p>We use a mix of traditional cost planning frameworks alongside
-                                            industry-standard software like CostX, MS Excel, and AutoCAD for quantity
+                                            industry-standard software like CostX, MS Excel, AutoCAD, Swift & Bluebeam Revu for quantity
                                             takeoff and cost analysis.</p>
                                     </div>
                                 </div>
@@ -578,32 +711,34 @@
         <!-- map -->
         <section class="map-1-section">
             <div class="p_absolute t_0 r_0 b_0 l_0">
-            <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2248.4911492448855!2d79.87668937268333!3d6.938145441359957!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ae259ab98a7185f%3A0xff14987417c85b89!2s3%2C%20608%20Dr%20Danister%20De%20Silva%20Mawatha%2C%20Colombo%2000900!5e1!3m2!1sen!2slk!4v1752229230763!5m2!1sen!2slk"
-                width="600" height="550" frameborder="0" style="border:0; width: 100%; height: 100%;"
-                allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
-                title="SAIHISS Group Office Location Map"></iframe>
-            </iframe>
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2248.4911492448855!2d79.87668937268333!3d6.938145441359957!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ae259ab98a7185f%3A0xff14987417c85b89!2s3%2C%20608%20Dr%20Danister%20De%20Silva%20Mawatha%2C%20Colombo%2000900!5e1!3m2!1sen!2slk!4v1752229230763!5m2!1sen!2slk"
+                    width="600" height="550" frameborder="0" style="border:0; width: 100%; height: 100%;"
+                    allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                    title="SAIHISS Group Office Location Map"></iframe>
+                </iframe>
             </div>
             <div class="auto-container">
                 <div class="contact-info-1-box alt">
                     <h4 class="fs_20 c_light mb_10">Contact Us</h4>
                     <span class="w_20 h_2 bg_light mr_10 d_iblock mb_20"></span>
 
-                    <h5 class="fs_18 c_light mb_10">United Arab Emirates</h5>
-                    <p class="c_light mb_10">PO Box 932, Sheikh Rashid Bin Saeed Al Maktoum St, Ajman, UAE</p>
+                    <h5 class="fs_18 c_light mb_10">Sri Lanka - Group Office</h5>
+                    <p class="c_light mb_10">No: 608 Level 3/2, Ascon Res & Commercial Complex,<br>Colombo 0900, Sri
+                        Lanka.</p>
                     <br>
 
-                    <h5 class="fs_18 c_light mb_10">Sri Lanka - Group Office</h5>
-                    <p class="c_light mb_10">No: 608 Level 3/2, Ascon Res & Commercial Complex,<br>Colombo 0900, Sri Lanka.</p>
-                    <br>
-                    
                     <h5 class="fs_18 c_light mb_10">Sri Lanka - Regional Office</h5>
-                    <p class="c_light mb_10">Level 2 & 3, (Seylan Bank Complex), Ampara 1st Street, Sammanthurai, Sri Lanka.</p>
+                    <p class="c_light mb_10">Level 2 & 3, (Seylan Bank Complex), Ampara 1st Street, Sammanthurai, Sri
+                        Lanka.</p>
                     <br>
 
                     <h5 class="fs_18 c_light mb_10">Australia / New Zealand</h5>
                     <p class="c_light mb_10">12/23 Bay Rd, Taren Point NSW 2229</p>
+                    <br>
+
+                    <h5 class="fs_18 c_light mb_10">United Arab Emirates</h5>
+                    <p class="c_light mb_10">PO Box 932, Sheikh Rashid Bin Saeed Al Maktoum St, Ajman, UAE</p>
                 </div>
             </div>
         </section>
@@ -654,8 +789,8 @@
                     <!-- Company Info -->
                     <div class="col-lg-3 col-md-6">
                         <div class="about-widget mb_40">
-                            <div class="logo mb_30">
-                                <img src="assets/images/logo-light.png" alt="SAIHISS Group Logo">
+                            <div class="logo mb_30" style="background: #D3DBE2;">
+                                <img src="assets/images/logo.png" alt="SAIHISS Group Logo">
                             </div>
                             <p class="c_light2 fs_17 fw_medium">
                                 SAIHISS Group is a leading consultancy firm offering Project Management and
@@ -686,13 +821,17 @@
                                 <li><a href="services/bill-of-quantities.html">Bills of Quantities</a></li>
                                 <li><a href="services/carbon-cost-management.html">Carbon Cost Management</a></li>
                                 <li><a href="services/consultancy-advisory.html">Consultancy & Advisory</a></li>
-                                <li><a href="services/cost-commercial-management.html">Cost & Commercial Management</a></li>
-                                <li><a href="services/construction-project-management.html">Construction Project Management</a></li>
-                                <li><a href="services/contract-advisory-services.html">Contract Advisory Services</a></li>
+                                <li><a href="services/cost-commercial-management.html">Cost & Commercial Management</a>
+                                </li>
+                                <li><a href="services/construction-project-management.html">Construction Project
+                                        Management</a></li>
+                                <li><a href="services/claims-preparation-defence.html">Claim Preparation and Defence</a>
+                                </li>
                                 <li><a href="services/mep.html">MEP</a></li>
                                 <li><a href="services/programme-management.html">Programme Management</a></li>
                                 <li><a href="services/project-controls.html">Project Controls</a></li>
-                                <li><a href="services/project-management-consultancy.html">Project Management Consultancy</a></li>
+                                <li><a href="services/project-management-consultancy.html">Project Management
+                                        Consultancy</a></li>
                             </ul>
                         </div>
                     </div>
@@ -706,17 +845,20 @@
                                 LEVEL 3/2, No: 608, <br> Dr. Danister De Silva Mawatha,<br>Baseline Road, Colombo 009
                             </p>
                             <p class="c_light2 fw_medium mb_10"><strong>Phone:</strong> (+94) 77 333 2008</p>
+                            <p class="c_light2 fw_medium mb_10"><strong>Office:</strong> (+94) 67 205 6777</p>
                             <p class="c_light2 fw_medium mb_10"><strong>Email:</strong> <a
                                     href="mailto:hello@saihissgroup.com" class="c_light2">hello@saihissgroup.com</a>
                             </p>
                             <p class="c_light2 fw_medium"><strong>Hours:</strong> Mon - Sat: 9:00 - 17:00</p>
 
                             <ul class="footer-social-media mt_20">
-                                <li><a class="hvr-zoom-1 hvr-zoom-1-primary" href="#"><i
+                                <li><a class="hvr-zoom-1 hvr-zoom-1-primary" href="https://www.facebook.com/saihiss/"><i
                                             class="fab fa-facebook-f"></i></a></li>
-                                <li><a class="hvr-zoom-1 hvr-zoom-1-primary" href="#"><i
+                                <li><a class="hvr-zoom-1 hvr-zoom-1-primary"
+                                        href="https://www.linkedin.com/company/saihiss/"><i
                                             class="fab fa-linkedin-in"></i></a></li>
-                                <li><a class="hvr-zoom-1 hvr-zoom-1-primary" href="#"><i class="fab fa-twitter"></i></a>
+                                <li><a class="hvr-zoom-1 hvr-zoom-1-primary" href="https://x.com/SAIHISSx"><i
+                                            class="fab fa-twitter"></i></a>
                                 </li>
                             </ul>
                         </div>

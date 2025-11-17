@@ -601,6 +601,7 @@ ul.header-top-1-contact-info li a:hover {
 }
 .main-header .header-upper .logo-box {
 	z-index: 10;
+	background: #D3DBE2;
 }
 .main-header .header-upper .logo-box .logo {
 	position: relative;
@@ -1214,6 +1215,7 @@ ul.header-top-1-contact-info li a:hover {
 }
 
 .main-header .sticky-header .header-upper .logo-box .logo {
+	background-color: rgb(211, 219, 226);
 	padding: 18.5px 0px;
 }
 .sticky-header .main-menu .navigation>li {
@@ -1285,6 +1287,7 @@ ul.header-top-1-contact-info li a:hover {
 	display: block !important;
 }
 .mobile-menu .nav-logo {
+	background: rgb(211, 219, 226);
 	position: relative;
 	padding: 30px 25px;
 	text-align: left;
@@ -5458,7 +5461,6 @@ header.main-header.header-style-ten .auto-container {
 }
 
 header.main-header.header-style-ten .logo-box {
-    background: #222;
     padding: 3px 40px;
     margin-left: -15px;
 }
@@ -6087,7 +6089,7 @@ cite.projectdetails-1-author-name {
 .sub-title{
 	position: relative;
 	display: inline-block;
-	font-size: 16px;
+	font-size: 26px;
 	line-height: 26px;
 	font-family: 'Jost', sans-serif;
 	font-weight: 700;
@@ -6908,10 +6910,10 @@ cite.projectdetails-1-author-name {
 .sec-title h2{
 	position: relative;
 	display: block;
-	font-size: 45px;
-	line-height: 55px;
+	font-size: 36px;
+	line-height: 42px;
 	color: #161837;
-	font-weight: 900;
+	font-weight: 500;
 }
 
 
@@ -11345,10 +11347,10 @@ figure{
 .about-style-seven .content-box h2{
 	position: relative;
 	display: block;
-	font-size: 42px;
-	line-height: 55px;
+	font-size: 32px;
+	line-height: 42px;
 	color: #fff;
-	font-weight: 300;
+	font-weight: 500;
 	margin-bottom: 23px;
 }
 
@@ -11425,9 +11427,9 @@ figure{
 
 .service-style-five .sec-title h2{
 	color: #fff;
-	font-size: 55px;
-	line-height: 65px;
-	font-weight: 400;
+	font-size: 26px;
+	line-height: 42px;
+	font-weight: 500;
 }
 
 .service-style-five .content-box{
@@ -15871,11 +15873,11 @@ figure{
 .feature-block-three .inner-box h4{
 	position: relative;
 	display: block;
-	font-size: 20px;
-	line-height: 30px;
+	font-size: 26px;
+	line-height: 40px;
 	font-family: 'Barlow', sans-serif;
 	color: #000000;
-	font-weight: 500;
+	font-weight: 600;
 	margin-bottom: 11px;
 }
 
@@ -16096,8 +16098,9 @@ figure{
 }
 
 .about-style-15 .content-box .sec-title h2{
-	font-size: 50px;
-	line-height: 60px;
+	font-size: 32px;
+	line-height: 42px;
+	font-weight: 600;
 }
 
 .about-style-15 .content-box .text-box p{
